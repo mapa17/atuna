@@ -49,7 +49,7 @@ repos:
       - id: ty
         name: ty
         entry: ty check
-        args: [--python, .venv/bin/python]
+        args: [--python, .venv/bin/python, src]
         language: python
 
 # Configuration for pre-commit.ci (if using pre-commit.ci service)
