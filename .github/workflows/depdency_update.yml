@@ -44,7 +44,7 @@ jobs:
 
     - name: Test with updated dependencies
       run: |
-        uv run ruff check src/
+        uv run ruff check --fix src/
 
     # Generate an installation access token
     - name: Generate GitHub App Token for PR creation
